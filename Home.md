@@ -6,4 +6,12 @@ Aplicativo piloto para aprendizagem de desenvolvimento mobile com flutter, utili
 Referências:
 https://startflutter.com/   - templates
 https://flutter.io/         - site oficial
-http://mutisya.com/         
+http://mutisya.com/   
+
+Vídeos sobre Flutter
+https://youtu.be/iRq882L1u8k
+https://youtu.be/hOsSDTxzrKQ
+
+Artigos:
+https://www.devmedia.com.br/primeiros-passos-com-a-google-dart/32954
+      
