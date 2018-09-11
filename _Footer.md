@@ -1,1 +1,0 @@
-Tutorial para criar Lista com Scroll: https://medium.com/flutter-community/creating-draggable-scrollbar-in-flutter-a0ae8cf3143b
