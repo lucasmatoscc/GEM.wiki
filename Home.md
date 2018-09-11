@@ -11,6 +11,7 @@ http://mutisya.com/
 Vídeos sobre Flutter
 https://youtu.be/iRq882L1u8k
 https://youtu.be/hOsSDTxzrKQ
+https://youtu.be/tMWnoTy180A
 
 Artigos:
 https://www.devmedia.com.br/primeiros-passos-com-a-google-dart/32954
