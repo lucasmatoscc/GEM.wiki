@@ -19,3 +19,6 @@ https://www.devmedia.com.br/primeiros-passos-com-a-google-dart/32954
 https://medium.com/collabcode/flutter-construindo-uma-linda-aplicação-de-notícias-parte-1-f0cbeecb7ab
 
 Tutorial para criar listas com Scroll no Flutter: https://medium.com/flutter-community/creating-draggable-scrollbar-in-flutter-a0ae8cf3143b
+
+Consumo serviço API Cartola:
+https://github.com/renatorib/cartola-api
