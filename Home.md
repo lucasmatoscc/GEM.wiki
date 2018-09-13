@@ -22,3 +22,6 @@ Tutorial para criar listas com Scroll no Flutter: https://medium.com/flutter-com
 
 Consumo serviço API Cartola:
 https://github.com/renatorib/cartola-api
+
+Top Dart packages
+https://pub.dartlang.org/packages/
