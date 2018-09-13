@@ -1,3 +1,6 @@
+Artigo Consumo API
+https://medium.com/@mohamedraja_77/create-your-first-api-call-in-flutter-a04d023ebd50
+
 Status do mercado
 GET https://api.cartolafc.globo.com/mercado/status
 
