@@ -20,12 +20,8 @@ https://medium.com/collabcode/flutter-construindo-uma-linda-aplicação-de-notí
 
 Tutorial para criar listas com Scroll no Flutter: https://medium.com/flutter-community/creating-draggable-scrollbar-in-flutter-a0ae8cf3143b
 
-Consumo serviço API Cartola:
-https://github.com/renatorib/cartola-api
-
 Top Dart packages
 https://pub.dartlang.org/packages/
-
 
 Arquitetura
 https://aloisdeniel.github.io//flutter-introduction/
