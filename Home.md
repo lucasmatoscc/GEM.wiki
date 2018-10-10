@@ -28,3 +28,6 @@ https://aloisdeniel.github.io//flutter-introduction/
 
 Free Templates
 https://startflutter.com/
+
+quicktype
+https://app.quicktype.io/
