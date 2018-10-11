@@ -29,5 +29,5 @@ https://aloisdeniel.github.io//flutter-introduction/
 Free Templates
 https://startflutter.com/
 
-quicktype Sistema para facilitar geração de Models a partir de um Json
+Sistema para facilitar geração de Models a partir de um Json
 https://app.quicktype.io/
