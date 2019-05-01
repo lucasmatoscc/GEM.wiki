@@ -31,3 +31,5 @@ https://startflutter.com/
 
 Sistema para facilitar geração de Models a partir de um Json
 https://app.quicktype.io/
+
+https://medium.com/collabcode/flutter-construindo-uma-linda-aplica%C3%A7%C3%A3o-de-not%C3%ADcias-parte-1-f0cbeecb7ab
